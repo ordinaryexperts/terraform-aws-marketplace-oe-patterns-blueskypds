@@ -1,5 +1,5 @@
 variable "request_crawl_from_bluesky" {
-  description = "Optional: Request that this PDS be crawled by Bluesky network"
+  description = "Optional: If 'true' (default), the PDS asks the Bluesky relay (https://bsky.network, set as PDS_CRAWLERS) to crawl it whenever its repos change. If 'false', PDS_CRAWLERS is left empty and the PDS is not announced to any relay"
   type        = string
   default     = "true"
 }
