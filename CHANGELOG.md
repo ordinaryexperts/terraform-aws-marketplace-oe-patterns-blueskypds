@@ -1,5 +1,12 @@
 # Unreleased
 
+2.3.1
+-----
+* Upgrading to OE Bluesky PDS Pattern 2.3.1: the instance reports success to CloudFormation only once the PDS health endpoint answers, so a PDS that does not start fails the create or update. See the pattern CHANGELOG: https://github.com/ordinaryexperts/aws-marketplace-oe-patterns-blueskypds/blob/main/CHANGELOG.md
+* Update `template_url` to the Marketplace-hosted 2.3.1 template
+* The template renames its AMI parameter to `AsgAmiIdv231`, which the module leaves at its default
+* No module variable or output changes
+
 2.3.0
 -----
 * Upgrading to OE Bluesky PDS Pattern 2.3.0 (Bluesky PDS `0.4.7001`, Debian 13 base image). See the pattern CHANGELOG: https://github.com/ordinaryexperts/aws-marketplace-oe-patterns-blueskypds/blob/main/CHANGELOG.md
